@@ -1,0 +1,20 @@
+Package: pubhutils
+Title: Utility Functions for Public Health Research
+Version: 0.0.0.9000
+Authors@R:
+    person("Yi", "Liu",
+           email = "yil@email.gwu.edu",
+           role = c("aut", "cre"))
+Description: Utility functions for public health analyses.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+VignetteBuilder: knitr
+Depends: 
+    R (>= 3.5)
+LazyData: true

@@ -1,0 +1,49 @@
+---
+title: "Introduction to pubhutils"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Introduction to pubhutils}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+## Introduction
+
+The pubhutils package provides utility functions
+for public health research and statistical analysis.
+
+```{r}
+library(pubhutils)
+```
+
+## Prediction Error
+
+We can evaluate prediction accuracy using RMSE and MAE.
+
+```{r}
+observed <- c(2, 4, 6)
+predicted <- c(2.2, 3.8, 6.5)
+
+rmse(observed, predicted)
+mae(observed, predicted)
+```
+
+## Risk Ratio
+
+Suppose 20 out of 100 individuals in the exposed
+group experience an event, compared with 10 out of
+100 individuals in the control group.
+
+```{r}
+risk_ratio(20, 100, 10, 100)
+```
+
+A risk ratio of 2 indicates that the observed risk
+in the exposed group is twice that in the control group.
